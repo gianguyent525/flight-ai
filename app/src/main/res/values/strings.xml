@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lgoin</string>
+    <string name="default_web_client_id">506156749702-7htb4pu9palkbban34lu8q2vqul8744e.apps.googleusercontent.com</string>
+    <string-array name="room_types">
+        <item>Standard</item>
+        <item>Deluxe</item>
+        <item>Suite</item>
+    </string-array>
+
+
+</resources>
+

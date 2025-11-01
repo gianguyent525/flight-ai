@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "506156749702",
+    "project_id": "money-manage-5f754",
+    "storage_bucket": "money-manage-5f754.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506156749702:android:da34a258977624ac72d207",
+        "android_client_info": {
+          "package_name": "com.example.lgoin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "506156749702-ghoek6l14pj6vm36t5qj9k5bcpdrg90r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lgoin",
+            "certificate_hash": "63868f1f9b5a76e60eb98de97487bea5f3e338cf"
+          }
+        },
+        {
+          "client_id": "506156749702-7htb4pu9palkbban34lu8q2vqul8744e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEbzzxU0PaJh_aOdfjlfj83yy3omqRnLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "506156749702-7htb4pu9palkbban34lu8q2vqul8744e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
